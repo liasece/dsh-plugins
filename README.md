@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/liasece/dsh-plugins/main/market.json
 
 | 插件 | 版本 | 说明 |
 | --- | --- | --- |
-| [`oh-my-dsh`](https://github.com/liasece/oh-my-dsh) | `0.1.0` | 三合一：峰谷动态（按会话、按时段换真实路由）、输入框候选（回合结束后给几条下一步）、输入历史（空草稿按 ↑ 召回发过的消息）。三项各有一个总开关，关掉即彻底停手。 |
+| [`oh-my-dsh`](https://github.com/liasece/oh-my-dsh) | `0.2.0` | 八项功能共用一页设置，涵盖峰谷动态、提示词候选、拖动引用、会话创建与消息、工作区状态、目录和文件夹迁移。适用于 DSH `^0.3.0-rc.1`，DSH 0.2 用户可保留插件 0.1.0。 |
 
 ## 发布新版本
 

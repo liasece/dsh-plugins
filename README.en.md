@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/liasece/dsh-plugins/main/market.json
 
 | Plugin | Version | What it does |
 | --- | --- | --- |
-| [`oh-my-dsh`](https://github.com/liasece/oh-my-dsh) | `0.1.0` | Three in one: peak/off-peak routing per session, next-message candidates above the composer, and ↑-recall of previously sent messages. Each feature has its own master switch. |
+| [`oh-my-dsh`](https://github.com/liasece/oh-my-dsh) | `0.2.0` | Eight switches on one page for peak/off-peak routing, prompt candidates, drag-to-reference, session creation and messaging, workspace status, directory changes and folder moves. Requires DSH `^0.3.0-rc.1`. Keep plugin 0.1.0 for DSH 0.2. |
 
 ## Publishing a version
 

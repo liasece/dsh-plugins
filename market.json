@@ -40,8 +40,8 @@
         "zh": "OhMyDSH"
       },
       "description": {
-        "en": "Peak/off-peak model routing, prompt candidates and ↑-recall history in one plugin. Each feature has its own switch on its own settings page, and every field keeps the name it had when the three were separate plugins.",
-        "zh": "峰谷动态、提示词候选、输入历史三合一。每个功能各有自己的设置页和总开关，关掉即彻底停手（不占快捷键、不发请求、不动模型位）；配置沿用三个插件原来的字段名。"
+        "en": "Per-session peak/off-peak routing, prompt candidates, drag-to-reference, session creation and messaging, workspace status, directory changes and folder moves. Eight switches on one settings page. DSH handles input history.",
+        "zh": "峰谷动态、提示词候选、拖动引用、会话创建与消息、工作区状态、工作区目录和文件夹迁移。八项功能在同一页独立开关。输入历史由 DSH 提供。"
       },
       "icon": "icons/oh-my-dsh.svg",
       "author": "liasece",
@@ -59,9 +59,11 @@
           "off-peak",
           "prompt",
           "candidate",
-          "history",
-          "recall",
-          "switch"
+          "switch",
+          "session",
+          "workspace",
+          "migration",
+          "reference"
         ],
         "labels": [
           "chinese-first"
@@ -78,6 +80,18 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798192463,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liasece/oh-my-dsh",
+            "commit": "09c294d3daa6048ab3acadcdb7b6246f65a14f12"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1"
           }
         }
       ]
