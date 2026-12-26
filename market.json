@@ -93,6 +93,18 @@
           "engines": {
             "dsh": "^0.3.0-rc.1"
           }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798258732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liasece/oh-my-dsh",
+            "commit": "8b644249fb2a1995102949c7f3a80235cc7e160a"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1"
+          }
         }
       ]
     }
